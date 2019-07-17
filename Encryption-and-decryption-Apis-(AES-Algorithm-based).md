@@ -6,4 +6,4 @@
  }`
 
 # Decryption Api
-* convert encrypted text to original text- POST: http://localhost:8080/api/v1/decryption/{encryptedText}
+* convert encrypted text to original text- GET: http://localhost:8080/api/v1/decryption?textToDecrypt=TZS5iz5pKOK/b1L4MvHoYA==
